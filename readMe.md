@@ -40,8 +40,23 @@ From the `code/` directory:
 source("gammsClubLogo.R")
 ```
 
-This writes `gamms_club_hex.svg` to the working directory. The script does not create anything in `logos/`; those files were made by editing the script output in PowerPoint, then finalizing the logos in Inkscape.
+This writes `gamms_club_hex.svg` to the working directory. The script does not create anything in `logos/`; those files were made by editing the script output in PowerPoint, then finalizing designs and exporting to .png via Inkscape.
 
-## Notes
+## License
 
-Smooths are fit with the setting `fx = TRUE` (unpenalized), so that `k` alone dictates the 'wiggliness' of each curve. With the default REML penalization, the high-`k` curves would come out plottted nearly identical.
+This repository uses two licenses:
+
+| Files | License |
+|---|---|
+| Code (`*.R`) | [MIT](LICENSE) |
+| Logo artwork (`*.svg`, `*.png`, `*.pptx`) | [CC BY-NC 4.0](LICENSE-artwork.md) |
+
+You may share and adapt the logo for non-commercial use, provided you give credit.
+
+### Credit
+
+When using or adapting the logo, please credit it as:
+
+> GAMMs Club logo by Brady M. Chisholm (CC BY-NC 4.0)
+
+If you've modified it, add "adapted from" to the start of that line, e.g. *Adapted from GAMMs Club logo by Brady M. Chisholm (CC BY-NC 4.0)*. Where possible, link to this repository.
